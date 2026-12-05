@@ -126,3 +126,123 @@ Predictive maintenance could potentially support:
 
 Exploratory Data Analysis completed.
 
+---
+
+## Day 3 – Data Preprocessing and Feature Engineering
+
+### Objective
+
+Prepare the dataset for machine learning by
+performing feature selection, feature engineering,
+data transformation and class imbalance analysis.
+
+### Tasks Completed
+
+- Validated dataset quality and consistency.
+- Removed unnecessary identifier columns.
+- Excluded failure mode indicators to prevent
+  direct target leakage.
+- Created three domain-inspired engineered features.
+- Analyzed engineered feature distributions.
+- Compared failure and non-failure observations.
+- Separated input features and target variable.
+- Performed a stratified 80:20 train-test split.
+- Analyzed class imbalance.
+- Calculated balanced class weights.
+- Implemented numerical feature scaling.
+- Implemented categorical feature encoding.
+- Developed a reusable preprocessing transformer.
+- Exported training and testing datasets.
+- Saved and verified the fitted preprocessor.
+- Exported three additional visualizations.
+- Documented findings and business implications.
+
+### Key Findings
+
+- Total observations retained: 10,000.
+- Original input features: 6.
+- Newly engineered features: 3.
+- Input features before transformation: 9.
+- Input features after transformation: 11.
+- Training observations: 8,000.
+- Testing observations: 2,000.
+- Training failure observations: 271.
+- Testing failure observations: 68.
+- Class imbalance ratio: 28.52:1.
+
+Compared with non-failure observations:
+
+- Temperature difference was 6.16% lower.
+- Mechanical power was 16.63% higher.
+- Wear-load interaction was 70.58% higher.
+
+### Business Implications
+
+The engineered features may help identify
+equipment failure patterns and potentially support
+maintenance planning, equipment reliability,
+downtime reduction and operational efficiency
+in pharmaceutical manufacturing.
+
+Their predictive value will be evaluated during
+machine learning model development.
+
+### Deliverables
+
+- 03_data_preprocessing_feature_engineering.ipynb
+- X_train.csv
+- X_test.csv
+- y_train.csv
+- y_test.csv
+- X_train_processed.csv
+- X_test_processed.csv
+- preprocessor.joblib
+- engineered_feature_distributions.png
+- engineered_feature_boxplots.png
+- class_distribution_comparison.png
+
+### Cumulative Project Deliverables
+
+- Three completed Jupyter notebooks.
+- Six exported training and testing CSV files.
+- One reusable fitted preprocessing transformer.
+- Eleven high-resolution visualizations.
+
+### Limitations
+
+The AI4I 2020 dataset is synthetic and does not
+represent actual pharmaceutical manufacturing
+equipment.
+
+The findings represent associations rather than
+causal relationships.
+
+The project remains a proof of concept and
+requires validation using real industrial data.
+
+### Next Steps – Day 4
+
+- Establish a baseline classification model.
+- Train Logistic Regression.
+- Train Decision Tree.
+- Train Random Forest.
+- Explore additional classification models.
+- Evaluate class weighting strategies.
+- Perform stratified cross-validation.
+- Compare model performance metrics.
+- Analyze confusion matrices.
+- Identify the most suitable classification model.
+
+Preprocessing will be fitted within each
+cross-validation training fold to prevent
+preprocessing-related data leakage.
+
+The held-out test dataset will be reserved
+for final model evaluation.
+
+### Status
+
+Data preprocessing and feature engineering
+completed successfully.
+
+Ready for machine learning model development.
