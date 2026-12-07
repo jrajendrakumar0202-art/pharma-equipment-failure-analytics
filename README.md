@@ -614,7 +614,7 @@ The project should therefore be considered a proof of concept for failure-state 
 | Analytical result exports | Completed |
 | GitHub repository update | Completed |
 | Professional documentation | In progress |
-| Dependency version documentation | Pending |
+| Dependency version documentation | Completed |
 | Tableau dashboard | Pending |
 | Final project report | Pending |
 | Final presentation | Pending |
