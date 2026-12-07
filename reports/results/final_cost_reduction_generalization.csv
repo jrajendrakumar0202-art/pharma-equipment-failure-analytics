@@ -1,0 +1,3 @@
+Dataset,Observations,Default Cost,Optimized Cost,Cost Reduction,Cost Reduction (%),Cost Reduction per Observation
+Training OOF,8000,467000.0,365500.0,101500.0,21.734475374732334,12.6875
+Independent Test,2000,121500.0,110500.0,11000.0,9.053497942386832,5.5

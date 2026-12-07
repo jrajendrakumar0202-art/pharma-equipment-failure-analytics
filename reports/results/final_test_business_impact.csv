@@ -1,0 +1,7 @@
+Scenario,Model,Default Threshold,Optimized Threshold,Default Cost,Optimized Cost,Cost Reduction,Cost Reduction (%),Additional Detected Failures,Change in Missed Failures,Additional False Alerts,Change in Total Alerts
+Low Cost,Decision Tree,0.5,0.06,61500.0,85500.0,-24000.0,-39.02439024390244,7,-7,118,125
+Low Cost,Gradient Boosting,0.5,0.74,70000.0,70000.0,0.0,0.0,0,0,0,0
+Medium Cost,Decision Tree,0.5,0.06,121500.0,110500.0,11000.0,9.053497942386832,7,-7,118,125
+Medium Cost,Gradient Boosting,0.5,0.74,140000.0,140000.0,0.0,0.0,0,0,0,0
+High Cost,Decision Tree,0.5,0.06,301500.0,185500.0,116000.0,38.47429519071311,7,-7,118,125
+High Cost,Gradient Boosting,0.5,0.74,350000.0,350000.0,0.0,0.0,0,0,0,0

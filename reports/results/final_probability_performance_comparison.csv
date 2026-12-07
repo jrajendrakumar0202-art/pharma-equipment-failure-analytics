@@ -1,0 +1,3 @@
+Model,ROC-AUC,Average Precision,Baseline AP,AP Lift,Role
+Gradient Boosting,0.9709916575325783,0.9021387839553291,0.034,26.533493645744972,Statistical Reference Model
+Decision Tree,0.9693741627085617,0.8468232163594211,0.034,24.906565187041796,Primary Business Model

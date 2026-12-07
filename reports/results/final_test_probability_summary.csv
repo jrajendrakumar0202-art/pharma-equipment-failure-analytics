@@ -1,0 +1,3 @@
+Model,Total Predictions,Minimum Probability,Maximum Probability,Mean Probability,Missing Probabilities,Prediction Status
+Decision Tree,2000,0.0008811866647084741,1.0,0.033711423781336604,0,COMPLETED
+Gradient Boosting,2000,0.0006784440788502045,0.9999432249604764,0.0328113138008577,0,COMPLETED

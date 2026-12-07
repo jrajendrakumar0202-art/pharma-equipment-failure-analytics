@@ -1,0 +1,7 @@
+Metric,Leading Configuration,Metric Value
+Accuracy,"Gradient Boosting (Optimized), Gradient Boosting (Default)",0.993
+Precision,"Gradient Boosting (Optimized), Gradient Boosting (Default)",1.0
+Recall,Decision Tree (Optimized),0.9264705882352942
+Specificity,"Gradient Boosting (Optimized), Gradient Boosting (Default)",1.0
+F1-Score,"Gradient Boosting (Optimized), Gradient Boosting (Default)",0.8852459016393442
+Balanced Accuracy,Decision Tree (Optimized),0.9319205943246864

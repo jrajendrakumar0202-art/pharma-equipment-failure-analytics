@@ -1,0 +1,13 @@
+Metric,Value
+Scenario,Medium Cost
+Model,Decision Tree
+Default Threshold,0.5
+Optimized Threshold,0.06
+Default Cost,121500.0
+Optimized Cost,110500.0
+Cost Reduction,11000.0
+Cost Reduction (%),9.053497942386832
+Additional Detected Failures,7
+Change in Missed Failures,-7
+Additional False Alerts,118
+Change in Total Alerts,125

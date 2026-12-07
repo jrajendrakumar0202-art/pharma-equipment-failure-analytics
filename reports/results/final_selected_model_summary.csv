@@ -1,0 +1,3 @@
+Configuration,Model,Role,Threshold,Accuracy,Precision,Recall,Specificity,F1-Score,Balanced Accuracy,Detected Failures,Missed Failures,False Maintenance Alerts,Correct Non-Failures,Total Maintenance Alerts,ROC-AUC,Average Precision,Total Simulated Cost,Cost per Observation,Cost Reduction vs Baseline (%)
+Decision Tree (Optimized),Decision Tree,Primary Business Model,0.06,0.937,0.3423913043478261,0.9264705882352942,0.9373706004140787,0.5,0.9319205943246864,63,5,121,1811,184,0.9693741627085617,0.8468232163594211,110500.0,55.25,83.75
+Gradient Boosting (Optimized),Gradient Boosting,Statistical Reference Model,0.74,0.993,1.0,0.7941176470588235,1.0,0.8852459016393442,0.8970588235294117,54,14,0,1932,54,0.9709916575325783,0.9021387839553291,140000.0,70.0,79.41176470588235

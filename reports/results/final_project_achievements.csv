@@ -1,0 +1,15 @@
+Project Achievement,Value
+Total Dataset Observations,10000
+Training Observations,8000
+Independent Test Observations,2000
+Total Failure Observations,339
+Model Configurations Evaluated,9
+Classification Threshold Combinations,909
+Cost-Sensitive Threshold Combinations,2727
+Final Trained Models,2
+Independent Test Configurations,4
+Independent Business Cost Combinations,12
+Final Evaluation CSV Files,32
+Total Project CSV Result Files,56
+Total Project Visualizations,54
+Final Project Key Findings,22

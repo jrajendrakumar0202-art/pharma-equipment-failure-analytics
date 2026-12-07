@@ -1,0 +1,10 @@
+Model,TN,FP,FN,TP,Consistency
+Dummy Classifier,7729,0,271,0,MATCHED
+Logistic Regression,7709,20,203,68,MATCHED
+Logistic Regression (Balanced),6545,1184,43,228,MATCHED
+Decision Tree,7715,14,46,225,MATCHED
+Decision Tree (Balanced),7355,374,18,253,MATCHED
+Random Forest,7722,7,54,217,MATCHED
+Random Forest (Balanced),7636,93,42,229,MATCHED
+Gradient Boosting,7722,7,50,221,MATCHED
+Gradient Boosting (Weighted),7537,192,31,240,MATCHED

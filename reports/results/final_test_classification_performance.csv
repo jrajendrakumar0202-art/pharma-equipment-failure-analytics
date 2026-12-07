@@ -1,0 +1,5 @@
+Configuration,Model,Role,Threshold Type,Threshold,Accuracy,Precision,Recall,Specificity,F1-Score,Balanced Accuracy,False Positive Rate,False Negative Rate,TN,FP,FN,TP,Total Maintenance Alerts
+Decision Tree (Default),Decision Tree,Primary Business Model,Default,0.5,0.9925,0.9491525423728814,0.8235294117647058,0.9984472049689441,0.8818897637795275,0.910988308366825,0.0015527950310559005,0.17647058823529413,1929,3,12,56,59
+Decision Tree (Optimized),Decision Tree,Primary Business Model,Optimized,0.06,0.937,0.3423913043478261,0.9264705882352942,0.9373706004140787,0.5,0.9319205943246864,0.06262939958592133,0.07352941176470588,1811,121,5,63,184
+Gradient Boosting (Default),Gradient Boosting,Statistical Reference Model,Default,0.5,0.993,1.0,0.7941176470588235,1.0,0.8852459016393442,0.8970588235294117,0.0,0.20588235294117646,1932,0,14,54,54
+Gradient Boosting (Optimized),Gradient Boosting,Statistical Reference Model,Optimized,0.74,0.993,1.0,0.7941176470588235,1.0,0.8852459016393442,0.8970588235294117,0.0,0.20588235294117646,1932,0,14,54,54

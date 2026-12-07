@@ -1,0 +1,2 @@
+Configuration,Accuracy,Precision,Recall,Specificity,F1-Score,Balanced Accuracy
+Majority-Class Baseline,0.966,0.0,0.0,1.0,0.0,0.5

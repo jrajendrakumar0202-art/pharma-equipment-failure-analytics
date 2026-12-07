@@ -1,0 +1,10 @@
+Rank,Model,ROC-AUC
+1,Random Forest,0.9810587813472906
+2,Random Forest (Balanced),0.9806754070904664
+3,Gradient Boosting (Weighted),0.9794080758765926
+4,Gradient Boosting,0.975929778058293
+5,Decision Tree,0.9601787297469301
+6,Decision Tree (Balanced),0.9472597811758943
+7,Logistic Regression (Balanced),0.9223459448981861
+8,Logistic Regression,0.9132915329670828
+9,Dummy Classifier,0.5

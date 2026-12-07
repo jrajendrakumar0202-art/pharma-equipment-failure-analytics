@@ -1,0 +1,3 @@
+Model,Preprocessor Fitted,Classifier Fitted,Original Features,Transformed Features,Target Classes,Probability Prediction Available
+Decision Tree,True,True,9,11,"[0, 1]",True
+Gradient Boosting,True,True,9,11,"[0, 1]",True

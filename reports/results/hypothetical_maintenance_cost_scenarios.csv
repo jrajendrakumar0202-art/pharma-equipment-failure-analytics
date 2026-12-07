@@ -1,0 +1,4 @@
+Scenario,Cost per Missed Failure,Cost per False Alert,FN-to-FP Cost Ratio
+Low Cost,5000,500,10.0
+Medium Cost,10000,500,20.0
+High Cost,25000,500,50.0

@@ -1,0 +1,4 @@
+Scenario,Rank,Model,Default Threshold,F1-Optimal Threshold,Cost-Optimal Threshold,Default Cost,F1-Optimized Cost,Cost-Optimized Cost,Cost Reduction,Cost Reduction (%),Default TP,Optimized TP,Default FN,Optimized FN,Default FP,Optimized FP,Optimized Precision,Optimized Recall,Optimized F1-Score
+Low Cost,1,Gradient Boosting,0.5,0.74,0.3,253500,256000,218500,35000,13.806706114398423,221,229,50,42,7,17,0.9308943089430894,0.8450184501845018,0.8858800773694391
+Medium Cost,1,Decision Tree,0.5,0.5,0.06,467000,467000,365500,101500,21.734475374732334,225,254,46,17,14,391,0.3937984496124031,0.9372693726937269,0.5545851528384279
+High Cost,1,Gradient Boosting (Weighted),0.5,0.89,0.18,871000,1255000,504000,367000,42.13547646383467,240,263,31,8,192,608,0.3019517795637199,0.9704797047970479,0.46059544658493873

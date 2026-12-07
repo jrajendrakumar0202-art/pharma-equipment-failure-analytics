@@ -1,0 +1,13 @@
+Scenario,Configuration,Threshold,Training Total Cost,Test Total Cost,Training Cost per Observation,Test Cost per Observation,Cost per Observation Gap
+Low Cost,Decision Tree (Default),0.5,237000,61500.0,29.625,30.75,1.125
+Low Cost,Decision Tree (Optimized),0.06,280500,85500.0,35.0625,42.75,7.6875
+Low Cost,Gradient Boosting (Default),0.5,253500,70000.0,31.6875,35.0,3.3125
+Low Cost,Gradient Boosting (Optimized),0.74,256000,70000.0,32.0,35.0,3.0
+Medium Cost,Decision Tree (Default),0.5,467000,121500.0,58.375,60.75,2.375
+Medium Cost,Decision Tree (Optimized),0.06,365500,110500.0,45.6875,55.25,9.5625
+Medium Cost,Gradient Boosting (Default),0.5,503500,140000.0,62.9375,70.0,7.0625
+Medium Cost,Gradient Boosting (Optimized),0.74,511000,140000.0,63.875,70.0,6.125
+High Cost,Decision Tree (Default),0.5,1157000,301500.0,144.625,150.75,6.125
+High Cost,Decision Tree (Optimized),0.06,620500,185500.0,77.5625,92.75,15.1875
+High Cost,Gradient Boosting (Default),0.5,1253500,350000.0,156.6875,175.0,18.3125
+High Cost,Gradient Boosting (Optimized),0.74,1276000,350000.0,159.5,175.0,15.5

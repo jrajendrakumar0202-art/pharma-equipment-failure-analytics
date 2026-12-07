@@ -1,0 +1,5 @@
+Configuration,TN,FP,FN,TP,Total Observations,Detected Failures,Missed Failures,False Maintenance Alerts,Total Maintenance Alerts
+Decision Tree (Default),1929,3,12,56,2000,56,12,3,59
+Decision Tree (Optimized),1811,121,5,63,2000,63,5,121,184
+Gradient Boosting (Default),1932,0,14,54,2000,54,14,0,54
+Gradient Boosting (Optimized),1932,0,14,54,2000,54,14,0,54

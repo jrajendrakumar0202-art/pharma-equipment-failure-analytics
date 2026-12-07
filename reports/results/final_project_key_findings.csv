@@ -1,0 +1,23 @@
+Key Finding,Value
+Total Dataset Observations,10000
+Training Observations,8000
+Independent Test Observations,2000
+Actual Test Failures,68
+Model Configurations Evaluated,9
+Primary Business Model,Decision Tree
+Primary Model Threshold,0.06
+Primary Model Test Precision,0.3423913043478261
+Primary Model Test Recall,0.9264705882352942
+Primary Model Test F1-Score,0.5
+Primary Model Detected Failures,63
+Primary Model Missed Failures,5
+Primary Model False Alerts,121
+Default Test Cost (EUR),121500.0
+Optimized Test Cost (EUR),110500.0
+Test Cost Reduction (EUR),11000.0
+Test Cost Reduction (%),9.053497942386832
+Statistical Reference Model,Gradient Boosting
+Statistical Reference Threshold,0.74
+Reference Model Test F1-Score,0.8852459016393442
+Reference Model Test ROC-AUC,0.9709916575325783
+Reference Model Test Average Precision,0.9021387839553291

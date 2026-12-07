@@ -1,0 +1,5 @@
+Configuration,Threshold,Detected Failures,Missed Failures,False Maintenance Alerts,Correct Non-Failures,Total Maintenance Alerts,Precision,Recall,Missed Failure Rate (%),Maintenance Alert Rate (%)
+Decision Tree (Default),0.5,56,12,3,1929,59,0.9491525423728814,0.8235294117647058,17.647058823529413,2.9499999999999997
+Decision Tree (Optimized),0.06,63,5,121,1811,184,0.3423913043478261,0.9264705882352942,7.352941176470589,9.2
+Gradient Boosting (Default),0.5,54,14,0,1932,54,1.0,0.7941176470588235,20.588235294117645,2.7
+Gradient Boosting (Optimized),0.74,54,14,0,1932,54,1.0,0.7941176470588235,20.588235294117645,2.7
