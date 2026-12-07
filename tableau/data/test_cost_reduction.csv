@@ -1,0 +1,7 @@
+Scenario,Model,Default Cost,Optimized Cost,Simulated Cost Reduction,Cost Reduction Fraction
+High Cost,Decision Tree,301500.0,185500.0,116000.0,0.38474295190713104
+High Cost,Gradient Boosting,350000.0,350000.0,0.0,0.0
+Low Cost,Decision Tree,61500.0,85500.0,-24000.0,-0.3902439024390244
+Low Cost,Gradient Boosting,70000.0,70000.0,0.0,0.0
+Medium Cost,Decision Tree,121500.0,110500.0,11000.0,0.09053497942386832
+Medium Cost,Gradient Boosting,140000.0,140000.0,0.0,0.0

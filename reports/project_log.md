@@ -246,3 +246,24 @@ Data preprocessing and feature engineering
 completed successfully.
 
 Ready for machine learning model development.
+
+## Day 5 – Technical Finalization and Tableau Data Preparation
+**Date: 07.12.2026**
+
+### Activities Completed
+- Completed threshold optimization and cost-sensitive model selection.
+- Evaluated the final models on the independent test dataset.
+- Completed business impact and financial analysis.
+- Updated GitHub documentation and validated project dependencies.
+- Reviewed and successfully re-executed all four existing notebooks.
+- Created Notebook 05 and generated seven validated Tableau-ready datasets.
+
+### Key Achievements
+- Achieved 92.65% failure recall using the optimized Decision Tree.
+- Identified 63 out of 68 test failure observations.
+- Demonstrated a simulated cost reduction of €11,000 (9.05%).
+- Successfully executed all five project notebooks in the existing environment.
+
+### Next Steps
+- Develop interactive Tableau dashboards.
+- Prepare the final project report and presentation.
