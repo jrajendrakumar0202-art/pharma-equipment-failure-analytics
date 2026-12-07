@@ -1,0 +1,14 @@
+# Pharmaceutical Equipment Failure Analytics
+# Python version: 3.14.6
+# Environment: Anaconda
+
+# Project dependencies
+numpy==2.4.6
+pandas==3.0.3
+matplotlib==3.11.0
+seaborn==0.13.2
+scikit-learn==1.9.0
+scipy==1.18.0
+joblib==1.5.3
+notebook==7.5.7
+ipykernel==6.31.0
