@@ -613,11 +613,11 @@ The project should therefore be considered a proof of concept for failure-state 
 | Technical validation | Completed |
 | Analytical result exports | Completed |
 | GitHub repository update | Completed |
-| Professional documentation | In progress |
+| Professional documentation | Completed |
 | Dependency version documentation | Completed |
-| Tableau dashboard | Pending |
-| Final project report | Pending |
-| Final presentation | Pending |
+| Tableau dashboard | Completed |
+| Final project report | Completed |
+| Final presentation | Prepared |
 
 ---
 
