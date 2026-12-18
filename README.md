@@ -620,9 +620,8 @@ The project should therefore be considered a proof of concept for failure-state 
 | Interactive Business Impact Analytics dashboard | Completed |
 | Final project report | Completed |
 | Final seven-slide PowerPoint presentation | Completed |
-| Five-minute speaking script | Completed |
 | Technical and business Q&A preparation | Completed |
-| Final presentation delivery | Scheduled – 17 December 2026 |
+| Final presentation delivery | Completed – 17 December 2026 |
 
 ---
 
